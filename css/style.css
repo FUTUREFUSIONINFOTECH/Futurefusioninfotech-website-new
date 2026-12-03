@@ -1516,7 +1516,7 @@ section {
     display: inline-flex;
   }
 
-  nav {
+  #navbar {
     position: fixed;
     top: 76px;
     left: 0;
@@ -1530,7 +1530,7 @@ section {
     display: none;
   }
 
-  nav.open {
+  #navbar.open {
     display: flex;
   }
 
