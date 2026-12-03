@@ -150,7 +150,7 @@ function connectFormSubmit(formId, successId) {
     try {
       const formData = Object.fromEntries(new FormData(form).entries());
 
-      const response = await fetch('https://formsubmit.co/ajax/futurefusioninfotech@gmail.com', {
+      const response = await fetch('https://formsubmit.co/ajax/support@futurefusioninfotech.com', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
