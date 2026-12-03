@@ -78,11 +78,15 @@
 
         <div class="contact-form-box">
           <h3>Business Opportunity Enquiry</h3>
-          <form action="https://formsubmit.co/support@futurefusioninfotech
-          .com" id="businessEnquiryForm" method="POST">
-            <input name="_subject" type="hidden" value="New Business Opportunity Enquiry"/>
-            <input name="_template" type="hidden" value="table"/>
+        <form
+    id="businessEnquiryForm"
+    action="https://formsubmit.co/support@futurefusioninfotech.com"
+    method="POST">
 
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_subject" value="New Business Opportunity Enquiry">
+    <input type="hidden" name="_next" value="https://futurefusioninfotech.com/?business_success=true#business-opportunities">
             <div class="form-row">
               <div class="form-group">
                 <label for="businessName">Name *</label>
@@ -164,7 +168,9 @@
             <button class="btn btn-primary btn-block" type="submit">
               Submit Business Enquiry <i class="fas fa-paper-plane"></i>
             </button>
-            <div class="form-success" id="businessFormSuccess" style="display:none;"></div>
+           <div id="businessSuccessMessage" class="success-message" style="display:none;">
+    ✅ Thank you! Your enquiry has been submitted successfully.
+</div>
           </form>
         </div>
       </div>
