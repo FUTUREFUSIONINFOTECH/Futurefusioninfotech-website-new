@@ -102,9 +102,15 @@
 
         <div class="contact-form-box">
           <h3>Send Us an Enquiry</h3>
-          <form action="https://formsubmit.co/support@futurefusioninfotech.com" id="contactForm" method="POST">
-            <input name="_subject" type="hidden" value="New Website Enquiry"/>
-            <input name="_template" type="hidden" value="table"/>
+    <form
+    id="contactForm"
+    action="https://formsubmit.co/support@futurefusioninfotech.com"
+    method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_subject" value="New Website Enquiry">
+    <input type="hidden" name="_next" value="https://futurefusioninfotech.com/?contact_success=true#contact">
 
             <div class="form-row">
               <div class="form-group">
@@ -152,7 +158,9 @@
             <button class="btn btn-primary btn-block" type="submit">
               Send Enquiry <i class="fas fa-paper-plane"></i>
             </button>
-            <div class="form-success" id="formSuccess" style="display:none;"></div>
+           <div id="contactSuccessMessage" class="success-message" style="display:none;">
+    ✅ Thank you! Your enquiry has been submitted successfully.
+</div>
           </form>
         </div>
       </div>
