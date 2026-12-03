@@ -124,3 +124,38 @@ if (mobileToggle && navbar) {
   }
 })();
 
+window.addEventListener('DOMContentLoaded', () => {
+
+    const params = new URLSearchParams(window.location.search);
+
+    // Contact Form
+    if (params.get('contact_success') === 'true') {
+
+        const msg = document.getElementById(
+            'contactSuccessMessage'
+        );
+
+        if (msg) {
+            msg.style.display = 'block';
+        }
+    }
+
+    // Business Form
+    if (params.get('business_success') === 'true') {
+
+        const msg = document.getElementById(
+            'businessSuccessMessage'
+        );
+
+        if (msg) {
+            msg.style.display = 'block';
+        }
+    }
+
+    // Remove URL parameters
+    window.history.replaceState(
+        {},
+        document.title,
+        window.location.pathname + window.location.hash
+    );
+});
